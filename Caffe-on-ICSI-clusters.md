@@ -61,6 +61,7 @@ OpenCV2.3 requires ffmpeg <= 0.8.xx. Download tar.bz2 from a homepage and extrac
 ### install opencv 2.3.1
 Download the package and extract it, and then go into that folder.
 ```shell
+mkdir build && cd build
 cmake -DCMAKE_INSTALL_PREFIX=$OPENCV23_ROOT -DWITH_PNG=OFF -DWITH_CUDA=OFF .. && make all && make install
 ```
 If you needs Python extensions, you may needs more setting here. Compiling with libpng and CUDA didn’t work.
