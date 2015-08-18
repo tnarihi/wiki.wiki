@@ -1,4 +1,4 @@
-I recommend you do all installation procedures on a computation node that have CUDA capable GPUs.
+I recommend you do all installation procedures on a computation node that has CUDA capable GPUs.
 
 ## Environment Variables
 
