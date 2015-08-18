@@ -1,3 +1,5 @@
+I recommend you do all installation procedures on a computation node that have CUDA capable GPUs.
+
 ## Environment Variables
 
 ### For System-wide Libraries or Vision Group Libraries
