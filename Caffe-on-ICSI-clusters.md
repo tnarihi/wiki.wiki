@@ -1,6 +1,10 @@
 I recommend you do all installation procedures on a computation node that has CUDA capable GPUs.
 
 ## Environment Variables
+You may create a source script that contains the following two environment variable settings, e.g. `$HOME/env/activate_caffe_deps`. Every time you run caffe, you will call:
+```shell
+source ~/env/activate_caffe_deps
+```
 
 ### For System-wide Libraries or Vision Group Libraries
 Some required libraries are already installed in ICSI machines.
