@@ -60,7 +60,7 @@ export PKG_CONFIG_PATH=$BLAS_ROOT/lib/pkgconfig:$PKG_CONFIG_PATH
 ### Install ffmpeg
 OpenCV2.3 requires ffmpeg <= 0.8.xx. Download tar.bz2 from a homepage and extract it, then go to that folder.
 ```shell
-./configure —prefix=$OPENCV23_ROOT —enable-shared && make all && make install
+./configure -prefix=$OPENCV23_ROOT -enable-shared && make all && make install
 ```
 ### install opencv 2.3.1
 Download the package and extract it, and then go into that folder.
