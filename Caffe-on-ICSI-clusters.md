@@ -62,6 +62,11 @@ OpenCV2.3 requires ffmpeg <= 0.8.xx. Download tar.bz2 from a homepage and extrac
 ```shell
 ./configure --prefix=$OPENCV23_ROOT --enable-shared && make all && make install
 ```
+### install libpng 1.6.x
+```shell
+./configure --prefix=$OPENCV23_ROOT && make all && make install
+```
+
 ### install opencv 2.3.1
 Download the package and extract it, and then go into that folder.
 ```shell
