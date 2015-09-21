@@ -31,22 +31,13 @@ cd snappy-1.1.3
 ./configure --prefix=$CAFFE_DEPS_ROOT && make install
 ```
 
-### TIFF
-```shell
-wget ftp://ftp.remotesensing.org/pub/libtiff/tiff-4.0.6.tar.gz
-tar xvf tiff-4.0.6.tar.gz
-cd tiff-4.0.6
-./configure --prefix=$CAFFE_DEPS_ROOT
-make install -j8
-```
-
 ### OpenCV
 ```shell
 wget https://github.com/Itseez/opencv/archive/2.4.11.zip && unzip 2.4.11.zip
 cd opencv-2.4.11
 mkdir build && cd build
 cmake -DCMAKE_INSTALL_PREFIX=$CAFFE_DEPS_ROOT -DPYTHON_INCLUDE_DIR=$PYTHON27_ROOT/include/python2.7 -DPYTHON_LIBRARY=$PYTHON27_ROOT/lib/libpython2.7.so -DCUDA_ARCH_BIN="3.0 3.5 5.0" -DBUILD_TIFF=ON ..
-
+make install
 ````
 
 ### Install Boost
@@ -67,4 +58,3 @@ cd boost_1_59_0
 ./bootstrap --prefix=$CAFFE_DEPS_ROOT
 ./b2 -s BZIP2_INCLUDE=$CAFFE_DEPS_ROOT/include -s BZIP_LIBPATH=$CAFFE_DEPS_ROOT/lib install  # options are b2 to find a path to bzlib and libbz2.so
 ```
-### 
