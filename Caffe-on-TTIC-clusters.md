@@ -50,6 +50,7 @@ make PREFIX=$CAFFE_DEPS_ROOT install
 make -f Makefile-libbz2_so PREFIX=$HOME/software/caffe_deps  # for shared lib
 cp libbzip2.so.1.0.* $CAFFE_DEPS_ROOT/lib
 (cd $CAFFE_DEPS_ROOT/lib && ln -s libbzip2.so.1.0.* libbzip2.so.1.0 && ln -s libbzip2.so.1.0 libbzip2.so)
+```
 
 #### boost-1.59
 ``` shell
@@ -60,7 +61,7 @@ cd boost_1_59_0
 ./b2 -s BZIP2_INCLUDE=$CAFFE_DEPS_ROOT/include -s BZIP_LIBPATH=$CAFFE_DEPS_ROOT/lib install  # options are b2 to find a path to bzlib and libbz2.so
 ```
 
-## Extra for my branch
+## Extras for my branch
 ### Python dependencies
 ```shell
 pip install h5py
