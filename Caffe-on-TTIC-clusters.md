@@ -58,7 +58,7 @@ tar xvf boost_1_59_0.tar.bz2
 cd boost_1_59_0
 ./bootstrap --prefix=$CAFFE_DEPS_ROOT
 ./b2 -s BZIP2_INCLUDE=$CAFFE_DEPS_ROOT/include -s BZIP_LIBPATH=$CAFFE_DEPS_ROOT/lib install  # options are b2 to find a path to bzlib and libbz2.so
-
+```
 
 ## Extra for my branch
 ### Python dependencies
