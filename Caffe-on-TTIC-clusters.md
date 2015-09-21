@@ -38,6 +38,7 @@ cd opencv-2.4.11
 mkdir build && cd build
 cmake -DCMAKE_INSTALL_PREFIX=$CAFFE_DEPS_ROOT -DPYTHON_INCLUDE_DIR=$PYTHON27_ROOT/include/python2.7 -DPYTHON_LIBRARY=$PYTHON27_ROOT/lib/libpython2.7.so -DCUDA_ARCH_BIN="3.0 3.5 5.0" -DBUILD_TIFF=ON ..
 make install
+cp lib/cv2.so $PYTHON27_ROOT/lib/python2.7/site-packages
 ````
 
 ### Install Boost
@@ -57,4 +58,13 @@ tar xvf boost_1_59_0.tar.bz2
 cd boost_1_59_0
 ./bootstrap --prefix=$CAFFE_DEPS_ROOT
 ./b2 -s BZIP2_INCLUDE=$CAFFE_DEPS_ROOT/include -s BZIP_LIBPATH=$CAFFE_DEPS_ROOT/lib install  # options are b2 to find a path to bzlib and libbz2.so
+
+
+## Extra for my branch
+### Python dependencies
+```shell
+pip install h5py
+pip install pycuda
+conda install scikit-cuda
+conda install theano
 ```
