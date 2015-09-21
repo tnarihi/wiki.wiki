@@ -65,6 +65,6 @@ cd boost_1_59_0
 ```shell
 pip install h5py
 pip install pycuda
-conda install scikit-cuda
+pip install scikit-cuda
 conda install theano
 ```
