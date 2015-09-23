@@ -61,6 +61,14 @@ cd boost_1_59_0
 ./b2 -s BZIP2_INCLUDE=$CAFFE_DEPS_ROOT/include -s BZIP_LIBPATH=$CAFFE_DEPS_ROOT/lib install  # options are b2 to find a path to bzlib and libbz2.so
 ```
 
+### Google Protobuf 2.6.1
+```shell
+wget https://github.com/google/protobuf/releases/download/v2.6.1/protobuf-2.6.1.tar.gz
+tar xvf protobuf-2.6.1.tar.gz
+cd protobuf-2.6.1
+./configure --prefix=$CAFFE_DEPS_ROOT && make install
+```
+
 ## Extras for my branch
 ### Python dependencies
 ```shell
