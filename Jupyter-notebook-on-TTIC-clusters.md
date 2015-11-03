@@ -9,4 +9,4 @@ srun JUPYTER_RUNTIME_DIR=$SOMEWHERE ipython notebook --ip=`hostname` --port=${<a
 ssh -L ${<arbitrary client port>}:${<compute node>}:${<server port>} ${<slurm login node>}
 ```
 
-* Connect on browser via http://localhost:<client port>/
+* Connect on browser via `http://localhost:<client port>/`
